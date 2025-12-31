@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7467977831821738234}
   - component: {fileID: 5249489026324969480}
   - component: {fileID: 2378899776147977652}
+  - component: {fileID: 3046690256680266820}
   m_Layer: 0
   m_Name: Enemy Mora
   m_TagString: Enemy
@@ -27,7 +28,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6060172160972651599}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7.26, y: -12.61, z: 1.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -109,12 +110,24 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.8062687, y: 1.6885281, z: 1.598608}
-  m_Center: {x: -0.07368755, y: 0.11517143, z: -0.08218837}
+  m_Size: {x: 1.8062687, y: 2.0022411, z: 1.598608}
+  m_Center: {x: -0.07368755, y: 0.27202815, z: -0.08218837}
+--- !u!114 &3046690256680266820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6060172160972651599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a98f363d3d0a104b9f5261a2e336e62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoraDMG
 --- !u!1001 &527044431570076178
 PrefabInstance:
   m_ObjectHideFlags: 0

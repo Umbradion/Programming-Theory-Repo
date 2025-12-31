@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8016343443342846497}
   - component: {fileID: 2794102523959652400}
   - component: {fileID: 514254623368423293}
+  - component: {fileID: 4000922397305984907}
   m_Layer: 0
   m_Name: Enemy Dog
   m_TagString: Enemy
@@ -29,7 +30,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4053884437371529987}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.70710576, w: 0.70710784}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
   m_LocalPosition: {x: 11.93, y: -8.32, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -108,7 +109,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -155,8 +156,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb79f0a8da2e23541867e143d96030be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DogMove
-  speed: 1.5
+  speed: 1.2
   guarded1: 1
+--- !u!114 &4000922397305984907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4053884437371529987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bd31e3983fe53642b9710f7ddbe9acc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DogDMG
 --- !u!1001 &6742567440094122065
 PrefabInstance:
   m_ObjectHideFlags: 0
